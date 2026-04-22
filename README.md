@@ -13,7 +13,7 @@ Developed by **Arjun Mehta**, this toolkit focuses on achieving a 100/100 score 
 - **Mobile-First UX:** 3D interactive elements optimized for touch targets.
 
 ## 🚀 Live Demo
-You can see this performance framework in action at: [Top Rummy Games Official](https://top-rummy.org)
+You can see this performance framework in action at: [Top Rummy Games](https://top-rummy.org)
 
 ## 📊 Technical Specs
 | Metric | Performance |
